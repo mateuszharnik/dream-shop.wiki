@@ -1,4 +1,4 @@
-All open source libraries I use to make Dream Shop:
+All open source libraries with licenses I use to make Dream Shop:
 
 - [joi](https://github.com/sideway/joi/blob/master/LICENSE.md)
 - [bcryptjs]()
